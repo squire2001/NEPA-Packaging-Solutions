@@ -103,16 +103,6 @@ a { color: inherit; }
   padding: clamp(4rem, 8vw, 7rem) clamp(1rem, 4vw, 2rem);
 }
 
-.hero::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: url("assets/nepa-packaging-solutions-watermark.png") no-repeat right center;
-  background-size: min(670px, 52vw);
-  opacity: 0.055;
-  pointer-events: none;
-}
-
 .hero-content,
 .hero-card {
   position: relative;
@@ -553,12 +543,6 @@ legend { padding: 0 0.35rem; }
     grid-template-columns: 1fr;
   }
 
-  .hero::before {
-    background-position: right 20% center;
-    background-size: 520px;
-    opacity: 0.04;
-  }
-
   .card-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -575,12 +559,6 @@ legend { padding: 0 0.35rem; }
   .brand-logo {
     width: min(275px, 70vw);
     max-height: 88px;
-  }
-
-  .hero::before {
-    background-position: center top 1.5rem;
-    background-size: 390px;
-    opacity: 0.035;
   }
 
   .card-grid, .form-grid {
